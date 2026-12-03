@@ -1,0 +1,11 @@
+# Binaries
+*.exe
+*.out
+school-app
+/bin/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
